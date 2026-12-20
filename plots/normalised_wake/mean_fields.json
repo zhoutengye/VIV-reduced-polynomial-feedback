@@ -1,0 +1,128 @@
+{
+  "field": "normalised",
+  "dt": 0.00125,
+  "mean_window": [
+    300,
+    600
+  ],
+  "sample_spacing": 0.2,
+  "snapshot_age": 300,
+  "records": {
+    "U": {
+      "case": "U",
+      "samples": 1501,
+      "cadence": 0.2,
+      "window": [
+        300,
+        600
+      ],
+      "reference_field": "fixed cylinder",
+      "separation_deg": 116.93735881309867,
+      "regional_variance": 1.4020383033766957,
+      "centreline_peaks": {
+        "u": {
+          "amplitude": 0.09395781197278394,
+          "x": 2.799999999999999
+        },
+        "v": {
+          "amplitude": 0.4730169470309306,
+          "x": 2.899999999999999
+        }
+      },
+      "normalised_pressure_sectors": {
+        "front": 0.42251412461012405,
+        "sides": 0.038400906526299336,
+        "rear": 0.5531357308202826
+      },
+      "upper_lower_from_front_deg": [
+        116.92468960278653,
+        116.95002802341082
+      ],
+      "max_centreline_velocity_error": 0.0,
+      "max_viscous_drag_error": 2.9976021664879227e-14,
+      "max_pressure_drag_error": 3.2951419370874646e-13
+    },
+    "B34": {
+      "case": "B34",
+      "samples": 1501,
+      "cadence": 0.2,
+      "window": [
+        300,
+        600
+      ],
+      "reference_field": "normalised",
+      "separation_deg": 115.06017102973354,
+      "regional_variance": 0.8559609957256463,
+      "centreline_peaks": {
+        "u": {
+          "amplitude": 0.17553870426199542,
+          "x": 4.899999999999999
+        },
+        "v": {
+          "amplitude": 0.293699563203974,
+          "x": 5.299999999999999
+        }
+      },
+      "normalised_pressure_sectors": {
+        "front": 0.4444131193670847,
+        "sides": 0.02337289205396003,
+        "rear": 0.4144574189263657
+      },
+      "upper_lower_from_front_deg": [
+        115.58039802229302,
+        114.53994403717405
+      ],
+      "max_centreline_velocity_error": 9.270362255620057e-15,
+      "max_viscous_drag_error": 7.438494264988549e-14,
+      "max_pressure_drag_error": 4.169997680492088e-13
+    },
+    "B12": {
+      "case": "B12",
+      "samples": 1501,
+      "cadence": 0.2,
+      "window": [
+        300,
+        600
+      ],
+      "reference_field": "normalised",
+      "separation_deg": 115.10189929522755,
+      "regional_variance": 0.828988125527009,
+      "centreline_peaks": {
+        "u": {
+          "amplitude": 0.16891159060277466,
+          "x": 5.099999999999999
+        },
+        "v": {
+          "amplitude": 0.2836096148210698,
+          "x": 5.199999999999998
+        }
+      },
+      "normalised_pressure_sectors": {
+        "front": 0.4434502535189392,
+        "sides": 0.023312226478344973,
+        "rear": 0.4140988899603392
+      },
+      "upper_lower_from_front_deg": [
+        115.33981990376036,
+        114.86397868669476
+      ],
+      "max_centreline_velocity_error": 5.218048215738236e-15,
+      "max_viscous_drag_error": 4.901634653720066e-14,
+      "max_pressure_drag_error": 1.6542323066914832e-13
+    }
+  },
+  "archives": {
+    "U": {
+      "file": "U_mean.npz"
+    },
+    "B34": {
+      "file": "B34_mean.npz"
+    },
+    "B12": {
+      "file": "B12_mean.npz"
+    },
+    "vorticity": {
+      "file": "vorticity.npz"
+    }
+  }
+}
