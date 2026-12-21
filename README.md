@@ -2,7 +2,7 @@
 
 Data and code for *Base-pressure recovery and closed-loop wake retention for a circular cylinder under reduced polynomial feedback*.
 
-Wei Sun, Chakho Lee, Qiaozhen Sun, Haijin Yan, Weiqi Shen, Feng Feng and Zhouteng Ye
+Wei Sun, Chakho Lee, Qiaozhen Sun, Haijin Yan, Weiqi Shen, Qiang Liu, Feng Feng and Zhouteng Ye
 
 ## Reproduce the figures
 
