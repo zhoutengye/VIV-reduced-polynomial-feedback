@@ -18,6 +18,14 @@ The ten PDFs in `figures/` use the same filenames as the LaTeX source, from `Fig
 
 For the Galerkin model calculations, run `python model/check.py`.
 
+## Graphical abstract
+
+![Cylinder wakes with and without feedback](plots/graphical-abstract/graphical-abstract.jpg)
+
+Run `python plots/graphical-abstract/render.py` from the repository folder to create `figures/graphical-abstract.jpg` (3600 × 3000 pixels, 300 dpi) and `figures/graphical-abstract.pdf`. The image above uses Times New Roman.
+
+The two snapshots show spanwise vorticity at the same elapsed time (τ = 324.2) in cylinder-centred coordinates. For the fixed cylinder, dashed and solid contours mark negative and positive vorticity at magnitudes 0.6, 1.3 and 2.1. For the 12-term feedback law, blue and red denote negative and positive vorticity. Both fields use units of U∞/D.
+
 ## Numerical configuration
 
 The two-dimensional simulations use [Nek5000 20.0-dev](https://github.com/Nek5000/Nek5000/tree/d083ef340f32fd69cc551a07c7fa56a64c743c05) with a moving spectral-element mesh. The table gives the main simulation settings. Length, velocity and time are scaled by the cylinder diameter D, the free-stream speed U∞ and D/U∞, respectively.
